@@ -1,6 +1,7 @@
-Characteristic 973B
+# Characteristic 973B
 
 Writing packet:
+
 | Byte | Value |
 | --- | --- |
 | 0 | Port number |
