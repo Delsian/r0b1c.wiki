@@ -1,4 +1,4 @@
-# Characteristic 973B
+### Characteristic 973B
 
 Writing packet:
 
