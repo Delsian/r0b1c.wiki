@@ -1,7 +1,15 @@
 
 ## Hardware
 
+### Schematic/PCB
+
 [Main block](https://workspace.circuitmaker.com/Projects/Details/Eugene-Krashtan-2/r0b1c)
+
+### 3D models
+
+Main block case
+
+### NXT/EV3 connection
 
 ## Communication over BLE
 
