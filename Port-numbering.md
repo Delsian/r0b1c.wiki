@@ -2,6 +2,8 @@
 
 Internal ports:
 
-4 Buzzer
-5 RGB LED
-6 Accelerometer
+| No | Target |
+| --- | --- |
+| 4 | Buzzer |
+| 5 | RGB LED |
+| 6 | Accelerometer |
