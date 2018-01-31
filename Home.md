@@ -2,7 +2,7 @@
 
 Communication over BLE
 
-Battery level
+Battery service 0x180F
 
 [Custom service](BLE-service)
 
