@@ -21,6 +21,8 @@ Direct replacing proprietary connector with RJ-12
 
 Battery service 0x180F
 
+DFU service
+
 [Custom service](BLE-service)
 
 
