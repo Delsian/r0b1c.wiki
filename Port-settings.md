@@ -1,10 +1,10 @@
 ### Characteristic 973B
 
-Writing packet:
+Packet (R/W):
 
 | Byte | Value |
 | --- | --- |
-| 0 | [Port number](Port-numbering) |
-| 1 | Device ID |
-
-After enabling notification r0b1c sends 4 notification packets (for each external port)
+| 0 | Device ID on PortA |
+| 1 | Device ID on PortB |
+| 2 | Device ID on PortC |
+| 3 | Device ID on PortD |
