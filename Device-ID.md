@@ -5,4 +5,4 @@ Enum represents connected device:
 | 0x00 | DUMMY | Empty port with default settings |
 | 0x01 | | |
 | ... | | |
-| 0xFE | KEEP | Code for Port Settings indicating "Keep previous setting" |
+| 0xFE | KEEP | Code for [Port Settings](Port-settings) indicating "Keep previous setting" |
