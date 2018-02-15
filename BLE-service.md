@@ -10,3 +10,9 @@ Characteristics:
 | 973E | Button | Read, Notify |
 | 973F | Power off | Write |
 | 9740 | Overload | Notify |
+
+
+## Short characteristic descriptions
+
+### "Power Off" characteristic
+Writing magic value "0xBADF00D" to this characteristic will switch off device immediately
