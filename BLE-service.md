@@ -15,5 +15,12 @@
 
 ## Short characteristic descriptions
 
+### "Battery Low" characteristic
+Indicates battery low condition, issued before device switching off
+Contains one byte, seconds before shutdown.
+
 ### "Power Off" characteristic
 Writing magic value "0xBADF00D" to this characteristic will switch off device immediately
+
+### "Overload" characteristic
+One byte with port number where overload occurs
