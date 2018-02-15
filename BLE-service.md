@@ -6,6 +6,7 @@ Characteristics:
 | --- | --- | --- |
 | 973B | [Port settings](Port-settings) | Write, Notify |
 | 973C | Port command | Read, Write |
-| 973D | Battery low | Read, Notify |
+| 973D | Battery low | Notify |
 | 973E | Button | Read, Notify |
 | 973F | Power off | Write |
+| 9740 | Overload | Notify |
