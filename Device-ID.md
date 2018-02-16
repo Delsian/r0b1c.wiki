@@ -2,7 +2,18 @@ Enum represents connected device:
 
 | Byte | Device | Notes |
 | --- | --- | --- |
-| 0x00 | DUMMY | Empty port with default settings |
-| 0x01 | | |
+| 0x00 | DUMMY | Empty port with default settings | 
+| 0x01 | MOTOR_S | Small motor (Overload current depends on motor size) |
+| 0x02 | MOTOR_M | Medium motor |
+| 0x03 | MOTOR_L | Large motor |
+| 0x10 | SERVO | Servomotor |
+| 0x20 | BUTTON | Pushbutton |
+| 0x30 | ULTRASONIC | Ultrasonic range sensor |
+| 0x40 | LIGHT | Light brick |
 | ... | | |
+| 0xC0 | INTERNAL | Value to split devices (internal and external) |
+| 0xC1 | LED | RGB LED on box top |
+| 0xC2 | GYRO | Internal gyroscope/accelerometer |
+| 0xC3 | BUZZ | Internal buzzer |
+| 0xC4 | BATT | Battery |
 | 0xFE | KEEP | Code for [Port Settings](Port-settings) indicating "Keep previous setting" |
