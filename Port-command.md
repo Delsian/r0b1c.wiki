@@ -12,6 +12,8 @@ All port commands have the similar format, but implementation of commands may di
 | --- | --- | --- |
 | 0 | Reset | Set all pins and values to default state |
 | 1 | Id | Get device Id  - respond with notification packet |
+| 2 | Set | Set primary value |
+| 3 | Get | Get primary valye in notification |
 | ... | | |
 | 0x5E | Set NV | Set NV values for port |
 | 0x80 | | |
