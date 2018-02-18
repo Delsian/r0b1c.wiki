@@ -11,9 +11,13 @@ All port commands have the similar format, but implementation of commands may di
 | Code | Name | Function |
 | --- | --- | --- |
 | 0 | Reset | Set all pins and values to default state |
-| 1 | Id | Get device Id  - respond with notification packet |
+| 1 | Id | Get device Id |
 | 2 | Set | Set primary value |
-| 3 | Get | Get primary valye in notification |
+| 3 | Get | Get primary value |
 | ... | | |
-| 0x5E | Set NV | Set NV values for port |
-| 0x80 | | |
+| >0x80 | Custom | Device specific codes |
+
+### Command result
+
+Read value with the same format. First byte 0xFE indicates error, second byte - error code.
+If the command generates no response, it should return error code 0.                                                                                                                                                          
