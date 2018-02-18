@@ -6,7 +6,7 @@
 | ID | Description | Mode |
 | --- | --- | --- |
 | 973B | [Port settings](Port-settings) | Write, Read |
-| 973C | [Port command](Port-command) | Write, Notify |
+| 973C | [Port command](Port-command) | Write, Read, Notify |
 | 973D | Battery low | Notify |
 | 973E | Button | Read, Notify |
 | 973F | Power off | Write |
