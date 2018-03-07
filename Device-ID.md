@@ -20,12 +20,20 @@ Enum represents connected device:
 
 ***
 
+## Motor (any)
 
 ## Servomotor
 
-## Button
+## Button (0x20)
 
-| Command | Description |
-| --- | --- |
-| GET | Return 1 if buttom pressed |
-| SET | 1 = Enable notifications |
+| Command | Bytes | Description |
+| --- | --- | --- |
+| GET | 1 | Return 1 if buttom pressed |
+| SET | 1 | 1 = Enable notifications |
+
+## LED (0xC1)
+
+| Command | Bytes | Description |
+| --- | --- | --- |
+| SET | 2 | RGB565 code |
+
