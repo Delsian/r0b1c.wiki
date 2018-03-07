@@ -24,7 +24,12 @@ Enum represents connected device:
 
 ## Servomotor
 
-## [#Button] (0x20)
+| Command | Bytes | Description |
+| --- | --- | --- |
+| GET | 1 |  |
+| SET | 1 |  | 
+
+## [Button] (0x20)
 
 | Command | Bytes | Description |
 | --- | --- | --- |
