@@ -12,7 +12,7 @@ Enum represents connected device:
 | 0x40 | LIGHT | Light brick |
 | ... | | |
 | 0xC0 | INTERNAL | Value to split devices (internal and external) |
-| 0xC1 | LED | RGB LED on box top |
+| 0xC1 | LED | [RGB LED](#led-0xc1) on box top |
 | 0xC2 | GYRO | Internal gyroscope/accelerometer |
 | 0xC3 | BUZZ | Internal buzzer |
 | 0xC4 | BATT | Battery |
@@ -34,7 +34,7 @@ Enum represents connected device:
 | Command | Bytes | Description |
 | --- | --- | --- |
 | GET | 1 | Return 1 if buttom pressed |
-| SET | 1 | 1 = Enable notifications |
+| SET | 1 | 1 = Enable notifications on press/release |
 
 ## LED (0xC1)
 
@@ -42,3 +42,8 @@ Enum represents connected device:
 | --- | --- | --- |
 | SET | 2 | RGB565 code |
 
+## Gyro (0xC2)
+
+| Command | Bytes | Description |
+| --- | --- | --- |
+| GET | 3 | Accelerometer values (X,Y,Z) |
