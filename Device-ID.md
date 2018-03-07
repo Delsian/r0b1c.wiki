@@ -17,3 +17,15 @@ Enum represents connected device:
 | 0xC3 | BUZZ | Internal buzzer |
 | 0xC4 | BATT | Battery |
 | 0xFE | KEEP | Code for [Port Settings](Port-settings) indicating "Keep previous setting" |
+
+***
+
+
+## Servomotor
+
+## Button
+
+| Command | Description |
+| --- | --- |
+| GET | Return 1 if buttom pressed |
+| SET | 1 = Enable notifications |
