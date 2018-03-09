@@ -15,7 +15,7 @@ Enum represents connected device:
 | 0xC1 | LED | [RGB LED](#led-0xc1) on box top |
 | 0xC2 | GYRO | Internal gyroscope/accelerometer |
 | 0xC3 | BUZZ | Internal buzzer |
-| 0xC4 | BATT | Battery |
+| 0xC4 | BATT | [Battery](#battery-0xc4) |
 | 0xFE | KEEP | Code for [Port Settings](Port-settings) indicating "Keep previous setting" |
 
 ***
@@ -47,3 +47,19 @@ Enum represents connected device:
 | Command | Bytes | Description |
 | --- | --- | --- |
 | GET | 3 | Accelerometer values (X,Y,Z) |
+
+
+## Battery (0xC4)
+
+User can calibrate battery ADC to get correct fuel gauge.
+
+| Command | Bytes | Description |
+| --- | --- | --- |
+| GET | 2 | ADC value |
+| SET | 2 | Linear coefficient for level calculation |
+
+### Battery notification
+
+One byte with flags:
+
+| 00000 | Charging | Charged | Low |
