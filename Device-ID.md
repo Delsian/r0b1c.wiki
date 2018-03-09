@@ -63,3 +63,4 @@ User can calibrate battery ADC to get correct fuel gauge.
 One byte with flags:
 
 | 00000 | Charging | Charged | Low |
+| --- | --- | --- | --- |
