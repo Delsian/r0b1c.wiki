@@ -8,7 +8,7 @@ Enum represents connected device:
 | 0x03 | MOTOR_L | Large motor |
 | 0x10 | SERVO | Servomotor |
 | 0x20 | BUTTON | [Pushbutton](#button-0x20) |
-| 0x30 | ULTRASONIC | Ultrasonic range sensor |
+| 0x30 | ULTRASONIC | [Ultrasonic range sensor](#ultrasonic-0x30) |
 | 0x40 | LIGHT | Light brick |
 | ... | | |
 | 0xC0 | INTERNAL | Value to split devices (internal and external) |
@@ -35,6 +35,15 @@ Enum represents connected device:
 | --- | --- | --- |
 | GET | 1 | Return 1 if buttom pressed |
 | SET | 1 | 1 = Enable notifications on press/release |
+
+## Ultrasonic (0x30)
+
+Note: _Only one ultrasonic sensor supported in current version._
+
+| Command | Bytes | Description |
+| --- | --- | --- |
+| GET | 1 | Return range value in steps (2-100). One step equal ~2mm |
+| SET | 1 | 1 = Enable measurement |
 
 ## LED (0xC1)
 
