@@ -8,6 +8,7 @@ Enum represents connected device:
 | 0x03 | MOTOR_L | Large motor |
 | 0x10 | SERVO | Servomotor |
 | 0x20 | BUTTON | [Pushbutton](#button-0x20) |
+| 0x28 | ENCODER | Encoder |
 | 0x30 | ULTRASONIC | [Ultrasonic range sensor](#ultrasonic-0x30) |
 | 0x40 | LIGHT | Light brick |
 | ... | | |
