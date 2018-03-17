@@ -51,6 +51,7 @@ Note: _Only one ultrasonic sensor supported in current version._
 | Command | Bytes | Description |
 | --- | --- | --- |
 | SET | 2 | RGB565 code |
+| SET | 0 | stop color indication |
 
 ## Gyro (0xC2)
 
