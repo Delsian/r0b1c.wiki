@@ -5,7 +5,7 @@
 
 | ID | Description | Mode |
 | --- | --- | --- |
-| 973B | Programming* (todo) | Write, Read |
+| 973B | Program | Write, Notify |
 | 973C | [Port command](Port-command) | Write, Read, Notify |
 | 973D | Battery low | Notify |
 | 973E | Button | Read, Notify |
