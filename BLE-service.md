@@ -5,7 +5,7 @@
 
 | ID | Description | Mode |
 | --- | --- | --- |
-| 973B | Program | Write, Notify |
+| 973B | [Program](Program-Characteristic) | Write, Notify |
 | 973C | [Port command](Port-command) | Write, Read, Notify |
 | 973D | Battery low | Notify |
 | 973E | Button | Read, Notify |
